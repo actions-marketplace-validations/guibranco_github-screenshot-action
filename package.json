@@ -1,20 +1,21 @@
 {
   "name": "github-screenshot-action",
   "version": "1.0.0",
+  "type": "module",
   "main": "dist/main.js",
   "scripts": {
     "build": "tsc",
-    "test": "jest"
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js"
   },
   "dependencies": {
     "@actions/core": "3.0.1",
-    "p-limit": "^3.1.0",
-    "puppeteer": "^25.8.0"
+    "p-limit": "^7.3.3",
+    "puppeteer": "^26.3.0"
   },
   "devDependencies": {
     "@types/jest": "^30.0.0",
-    "jest": "^30.5.0",
-    "ts-jest": "^29.4.11",
+    "jest": "^30.5.2",
+    "ts-jest": "^29.4.15",
     "typescript": "^6.0.3"
   }
 }
